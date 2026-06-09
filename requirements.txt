@@ -1,0 +1,8 @@
+flask
+flask-socketio
+eventlet
+ollama
+faster-whisper
+piper-tts
+soundfile
+webrtcvad
